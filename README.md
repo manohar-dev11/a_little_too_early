@@ -56,6 +56,8 @@ The story is mobile-first. Use the scene dots or back/next controls to move betw
 
 If the GitHub repository has a different name, the workflow still picks up its path automatically. To preview a different path locally, pass the same option to both commands, such as `npm run build -- --base=/another-repo/` and `npm run preview -- --base=/another-repo/`.
 
+If the live page is blank and its HTML references `/src/main.tsx`, Pages is serving the project source. Set the Pages source to **GitHub Actions** and use `deploy.yml` as the only workflow that publishes to the `github-pages` environment. This workflow uploads the bundled JavaScript, CSS, and media from `dist/`.
+
 ### Vercel
 
 Import the project into Vercel, select the **Vite** framework preset, and set the build command to `npm run build -- --base=/`. The output directory is `dist`.
