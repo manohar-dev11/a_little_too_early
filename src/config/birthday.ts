@@ -53,19 +53,19 @@ export const birthday = {
   personalLetter: `I know your birthday isn't quite here yet, but I couldn't wait to remind you how much joy you bring into the lives around you. Thank you for being wonderfully, unmistakably you.\n\nMay the year ahead be gentle with your heart and generous with little reasons to smile. I'll be cheering you on today, on your birthday, and on all the ordinary days in between.\n\nWith all my love,\n{{sender}}`,
   photos: [
     {
-      src: publicAsset("images/memories/memory-one.svg"),
+      src: publicAsset("images/memories/image1.jpeg"),
       caption: "A day worth keeping",
-      alt: "Illustrated placeholder for a favorite photo",
+      alt: "Outdoor portrait in sunglasses and a burgundy top",
     },
     {
-      src: publicAsset("images/memories/memory-two.svg"),
+      src: publicAsset("images/memories/image2.jpg"),
       caption: "You, being you",
-      alt: "Illustrated placeholder for a happy memory",
+      alt: "Smiling selfie in a pink embroidered outfit",
     },
     {
-      src: publicAsset("images/memories/memory-three.svg"),
+      src: publicAsset("images/memories/image3.jpg"),
       caption: "One of my favourites",
-      alt: "Illustrated placeholder for a favorite moment",
+      alt: "Smiling portrait in a purple outfit with silver trim and hoop earrings",
     },
   ] satisfies BirthdayPhoto[],
   musicPath: publicAsset("audio/your-song.mp3"),

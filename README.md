@@ -8,7 +8,7 @@ Start with [`src/config/birthday.ts`](./src/config/birthday.ts). Update the samp
 
 ### Add personal photographs
 
-Replace the sample SVGs in `public/images/memories/` with your own images, or add new files there. Update the `photos` list in the config with each path relative to `public/`, a short caption, and descriptive alt text. Pass the path to `publicAsset()` without a leading slash so Vite can add the site's base path.
+Add or replace photos in `public/images/memories/`. Update the `photos` list in the config with each path relative to `public/`, a short caption, and descriptive alt text. Pass the path to `publicAsset()` without a leading slash so Vite can add the site's base path.
 
 ```ts
 {
@@ -66,7 +66,7 @@ Import the project into Vercel, select the **Vite** framework preset, and set th
 - `src/scenes/Scenes.tsx` — the seven illustrated interactive story scenes
 - `src/components/Illustrations.tsx` — original inline pastel SVG artwork
 - `src/hooks/useBirthdayCountdown.ts` and `src/utils/countdown.ts` — live timezone-aware birthday countdown
-- `public/images/memories/` — replaceable example photo illustrations
+- `public/images/memories/` — scrapbook photos
 - `public/audio/` — optional local audio
 - `vite.config.ts` and `.github/workflows/deploy.yml` — hosting configuration. For story changes, edit the birthday configuration and media files above.
 
