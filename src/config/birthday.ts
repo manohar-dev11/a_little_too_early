@@ -47,10 +47,19 @@ export const birthday = {
   name: "Rani",
   nickname: "sunshine",
   sender: "Your favourite human",
-  birthday: "2027-01-01",
+  birthday: "2026-12-16",
   timezone: "Asia/Kolkata",
   wish: "I hope your upcoming year is filled with beautiful memories, endless laughter, peaceful nights and everything your heart wishes for.",
-  personalLetter: `I know your birthday isn't quite here yet, but I couldn't wait to remind you how much joy you bring into the lives around you. Thank you for being wonderfully, unmistakably you.\n\nMay the year ahead be gentle with your heart and generous with little reasons to smile. I'll be cheering you on today, on your birthday, and on all the ordinary days in between.\n\nWith all my love,\n{{sender}}`,
+  personalLetter: `i know its not your birthday, but wishing you in advance
+advance happy birthday to my papa rani
+maybe we are not like before but remember you are always my favourite person
+my papa only ree
+and remember the days we are best friends talks a lot day and night and more always happy to talk to you
+so be happy and always be smile babes
+maybe im not beside you but always pray for you successs
+and manchiga sadhuko ikaa
+and lastyly
+ADVANCE HAPPY BIRTHDAY BANGARAM`,
   photos: [
     {
       src: publicAsset("images/memories/image1.jpeg"),

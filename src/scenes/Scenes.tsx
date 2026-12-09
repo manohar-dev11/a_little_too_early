@@ -214,7 +214,6 @@ export function LetterScene() {
         {opened && (
           <motion.article className="handwritten-letter" initial={{ opacity: 0, y: 34, rotate: 1 }} animate={{ opacity: 1, y: 0, rotate: 0 }} transition={{ duration: reduced ? 0 : 0.65 }}>
             <span className="letter-corner flower-corner"><Flowers /></span>
-            <p className="letter-greeting">My dearest {birthday.nickname},</p>
             <p className="letter-message">{personalLetter}</p>
             <span className="letter-corner letter-heart">♡</span>
           </motion.article>
