@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" fill="#f3ded6"/>
+  <path d="M0 206q68-65 132 2t126-2 62 1v113H0z" fill="#bfd0bd"/>
+  <circle cx="247" cy="68" r="31" fill="#f4cc8b"/>
+  <path d="M0 158q60-43 120 0t120 0 80 0v55q-60-45-120 0t-120 0-80 0z" fill="#e9b9ba"/>
+  <circle cx="161" cy="139" r="38" fill="#d99a86"/>
+  <path d="M90 295q2-103 71-103t72 103" fill="#bd8790"/>
+  <path d="M131 134q7-36 37-30 20 4 26 23-22-12-63 7z" fill="#735449"/>
+  <circle cx="148" cy="144" r="3" fill="#493a37"/><circle cx="174" cy="144" r="3" fill="#493a37"/>
+  <path d="M153 158q8 6 16 0" fill="none" stroke="#855d59" stroke-width="3" stroke-linecap="round"/>
+  <path d="m55 67 5 12 13 1-10 8 3 12-11-7-11 7 3-12-10-8 13-1z" fill="#fff8e9"/>
+  <text x="160" y="302" text-anchor="middle" fill="#fff9f3" font-family="Georgia,serif" font-size="12">your favourite memory goes here</text>
+</svg>
