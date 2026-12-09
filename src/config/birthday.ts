@@ -60,12 +60,12 @@ export const birthday = {
     {
       src: publicAsset("images/memories/image2.jpg"),
       caption: "You, being you",
-      alt: "Smiling selfie in a pink embroidered outfit",
+      alt: "Smiling portrait in a purple outfit with silver trim and hoop earrings",
     },
     {
       src: publicAsset("images/memories/image3.jpg"),
       caption: "One of my favourites",
-      alt: "Smiling portrait in a purple outfit with silver trim and hoop earrings",
+      alt: "Smiling selfie in a pink embroidered outfit",
     },
   ] satisfies BirthdayPhoto[],
   musicPath: publicAsset("audio/your-song.mp3"),
